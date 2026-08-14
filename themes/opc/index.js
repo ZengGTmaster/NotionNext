@@ -52,11 +52,9 @@ const OpcFooter = () => (
   <footer className='opc-footer px-5 pb-8 text-xs md:px-10'>
     <div className='mx-auto flex max-w-6xl flex-col gap-2 border-t pt-5 sm:flex-row sm:items-center sm:justify-between'>
       <div className='opc-muted'>
-        由 <SmartLink href='https://notionnext.tangly1024.com/'>NotionNext</SmartLink> 开发 · 主题 OPC
+        由 <SmartLink href=''>NotionNext</SmartLink> 开发 · 主题 OPC
       </div>
       <div className='flex flex-wrap gap-3'>
-        <SmartLink href='https://notionnext.tangly1024.com/user-guide/start-here'>NotionNext 帮助</SmartLink>
-        <SmartLink href='https://notionnext.tangly1024.com/user-guide/themes/opc'>OPC 主题文档</SmartLink>
       </div>
     </div>
   </footer>
@@ -69,7 +67,7 @@ const SERVICE_DETAILS = {
   精通指板: '科学训练记忆吉他指板音，以音阶为主',
   CAGED系统: '用5个和弦为主架构，学习指板音，以和弦为主',
   指板上的乐理: '学习理解如何把乐理用在吉他上',
-  Brian Maillard主音吉他: '正在撰写教材第一册深度解读......'
+  BrianMaillard主音吉他: '正在撰写教材第一册深度解读......'
 }
 
 const ServiceCard = ({ name }) => (
