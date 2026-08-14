@@ -20,12 +20,13 @@ const CONFIG = {
   HEO_COLOR_TEXT: '#111827',
   HEO_COLOR_TEXT_SECONDARY: '#4b5563',
 
-  HEO_SITE_CREATE_TIME: '2021-09-21', // 建站日期，用于计算网站运行的第几天
+  HEO_SITE_CREATE_TIME: '2023-09-21', // 建站日期，用于计算网站运行的第几天
 
   // 首页顶部通知条滚动内容，如不需要可以留空 []
   HEO_NOTICE_BAR: [
-    { title: '欢迎来到我的博客', url: 'https://blog.tangly1024.com' },
-    { title: '访问文档中心获取更多帮助', url: 'https://docs.tangly1024.com' }
+    { title: '欢迎来到我的博客', url: 'https://www.mskyer.com' },
+    { title: '点击访问我的小红书', url: 'https://www.xiaohongshu.com/user/profile/69a6b74f0000000024020322' }
+    { title: '点击访问我的B站', url: 'https://space.bilibili.com/156820044' }
   ],
 
   // 英雄区左右侧组件颠倒位置
