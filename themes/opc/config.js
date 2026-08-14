@@ -10,13 +10,13 @@ const CONFIG = {
   OPC_SECONDARY_TEXT: '商店', // 副按钮文字
   OPC_SECONDARY_URL: 'https://www.mskyer.com/shop', // 副按钮链接
   OPC_STATUS_TEXT: '寄蜉蝣于天地,渺沧海之一粟', // 状态标签
-  OPC_CARD_TITLE: '优秀、睿智、帅气、诚实、可靠......', // 工作流卡片标题
+  OPC_CARD_TITLE: '电话：18989133114', // 工作流卡片标题
   OPC_CARD_DESCRIPTION:
-    '每轮只推进一个最小可验证目标：先买或接入成熟方案，再复制成熟做法，最后才自研；执行 AI 只领取一张任务单，交付文件后结束。', // 工作流说明
+    '地址：泸州市江阳区向阳三合院2号楼德宝名车2楼溪山钢琴旁。（导航搜索：溪山钢琴）', // 工作流说明
   OPC_NOW_TITLE: '最新动态', // 近况标题
   OPC_NOW_DESCRIPTION:
-    '当前所有方向都按 ready、running、review、done 的流水线推进，只统计有效产物、验收结果和真实业务数据。', // 近况说明
-  OPC_NOW_ITEMS: '游戏,小说,短剧,工具产品,流量媒体,AI企业工作流,量化交易', // 近况标签，英文逗号分隔
+    '撰写Brian Maillard系统主音吉他第一册，教材解读......', // 近况说明
+  OPC_NOW_ITEMS: '平凡吉他（初级篇）,平凡吉他（中级篇）,平凡吉他（高级篇）,精通指板,CAGED系统,指板上的乐理,Brian Maillard主音吉他系统', // 近况标签，英文逗号分隔
   OPC_COLOR_PRIMARY: '#2563eb', // 浅色主色
   OPC_COLOR_BG: '#f8fafc', // 浅色页面背景
   OPC_COLOR_CARD: '#ffffff', // 浅色卡片背景
