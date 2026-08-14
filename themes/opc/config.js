@@ -1,6 +1,6 @@
 const CONFIG = {
   OPC_NAME: '溪山吉他工作室 · 个人工作室', // 顶部名称
-  OPC_KICKER: '15年公办小学教育经验 / 12年', // 首屏标签
+  OPC_KICKER: '', // 首屏标签
   OPC_TITLE: '无心月空-曾老师', // 主标题
   OPC_SUBTITLE: '吉他教育博主，吉他维修维护师', // 副标题
   OPC_DESCRIPTION:
