@@ -61,13 +61,13 @@ const OpcFooter = () => (
 )
 
 const SERVICE_DETAILS = {
-  平凡吉他（初级篇）: '0基础民谣吉他入门教学第一册',
-  平凡吉他（中级篇）: '0基础民谣吉他入门教学第二册',
-  平凡吉他（高级篇）: '0基础民谣吉他入门教学第三册',
-  精通指板: '科学训练记忆吉他指板音，以音阶为主',
-  CAGED系统: '用5个和弦为主架构，学习指板音，以和弦为主',
-  指板上的乐理: '学习理解如何把乐理用在吉他上',
-  BrianMaillard主音吉他: '正在撰写教材第一册深度解读......'
+  '平凡吉他（初级篇）': '0基础民谣吉他入门教学第一册',
+  '平凡吉他（中级篇）': '0基础民谣吉他入门教学第二册',
+  '平凡吉他（高级篇）': '0基础民谣吉他入门教学第三册',
+  '精通指板': '科学训练记忆吉他指板音，以音阶为主',
+  'CAGED系统': '用5个和弦为主架构，学习指板音，以和弦为主',
+  '指板上的乐理': '学习理解如何把乐理用在吉他上',
+  'Brian Maillard主音吉他': '正在撰写教材第一册深度解读......'
 }
 
 const ServiceCard = ({ name }) => (
@@ -388,7 +388,7 @@ const LayoutIndex = props => {
           <div className='opc-divider flex items-center gap-4 border-b pb-5'>
             <SiteIcon icon={siteIcon} title={c('OPC_TITLE')} />
             <div>
-              <div className='opc-muted text-sm'>自动工作台</div>
+              <div className='opc-muted text-sm'>www.mskyer.com</div>
               <div className='mt-1 text-xl font-semibold'>{c('OPC_CARD_TITLE')}</div>
             </div>
           </div>
@@ -406,9 +406,9 @@ const LayoutIndex = props => {
           <div className='grid gap-5 lg:grid-cols-[0.9fr_1.1fr]'>
             <WorkflowNote />
             <div className='grid gap-3 sm:grid-cols-3'>
-              <WorkStep step='01' name='判断方向' detail='筛选值得投入的方向，定义目标和边界。' />
-              <WorkStep step='02' name='分配任务' detail='让多个 AI 组织彼此交接任务，自动产内容、做原型和跑策略。' />
-              <WorkStep step='03' name='监督修正' detail='人只监督结果，在关键时刻修正方向，不再做流程卡点。' />
+              <WorkStep step='01' name='前期沟通' detail='微信简单沟通约时间，线下工作室详谈了解。' />
+              <WorkStep step='02' name='确定课时' detail='确定学习方向，以及大概课时数量。' />
+              <WorkStep step='03' name='缴费上课' detail='确定上课时间，按时到工作室上课。（未成年独立来上课，与家长报备到位和离开时间）' />
             </div>
           </div>
         </section>
