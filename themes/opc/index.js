@@ -376,7 +376,7 @@ const LayoutIndex = props => {
             <ActionLink href={c('OPC_SECONDARY_URL')}>{c('OPC_SECONDARY_TEXT')}</ActionLink>
           </div>
           <div className='mt-6 flex flex-wrap gap-2 text-xs sm:mt-8'>
-            {['独立开发', '开源维护', '长期写作'].map(item => (
+            {['独立手艺人', '教学能手', '经验丰富'].map(item => (
               <span key={item} className='opc-secondary-action rounded-md border px-3 py-2'>
                 {item}
               </span>
@@ -396,7 +396,7 @@ const LayoutIndex = props => {
           <SiteCover src={siteCover} title={c('OPC_TITLE')} />
 
           <div className='opc-divider border-t pt-5'>
-            <div className='mb-2 text-sm font-semibold'>我的角色</div>
+            <div className='mb-2 text-sm font-semibold'>地址</div>
             <p className='opc-muted text-sm leading-6'>{c('OPC_CARD_DESCRIPTION')}</p>
           </div>
         </aside>
