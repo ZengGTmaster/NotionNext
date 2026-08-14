@@ -16,7 +16,7 @@ const CONFIG = {
   OPC_NOW_TITLE: '最新动态', // 近况标题
   OPC_NOW_DESCRIPTION:
     '撰写Brian Maillard系统主音吉他第一册，教材解读......', // 近况说明
-  OPC_NOW_ITEMS: '平凡吉他（初级篇）,平凡吉他（中级篇）,平凡吉他（高级篇）,精通指板,CAGED系统,指板上的乐理,Brian Maillard主音吉他系统', // 近况标签，英文逗号分隔
+  OPC_NOW_ITEMS: '平凡吉他（初级篇）,平凡吉他（中级篇）,平凡吉他（高级篇）,精通指板,CAGED系统,指板上的乐理,Brian Maillard主音吉他', // 近况标签，英文逗号分隔
   OPC_COLOR_PRIMARY: '#2563eb', // 浅色主色
   OPC_COLOR_BG: '#f8fafc', // 浅色页面背景
   OPC_COLOR_CARD: '#ffffff', // 浅色卡片背景
