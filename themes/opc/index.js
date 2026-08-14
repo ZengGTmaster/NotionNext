@@ -36,12 +36,12 @@ const WorkStep = ({ step, name, detail }) => (
 
 const WorkflowNote = () => (
   <div className='opc-method rounded-md border p-4 md:p-5'>
-    <div className='text-sm font-semibold'>协作方法</div>
+    <div className='text-sm font-semibold'>沟通流程</div>
     <p className='opc-muted mt-2 text-sm leading-6'>
-      每个 AI 项目都按一间小公司启动：总监定方向，助理管交接，策划、市场、美术、技术分别推进，最后由总监验收和派发下一步。
+      相互了解吉他的喜好程度、水平、上课时间等，建立基本信任；讲解我的教学流程，解答你的学前疑问。
     </p>
     <div className='mt-3 flex flex-wrap gap-2 text-xs'>
-      {['一轮一任务', '文档先交接', '人只做监督修正'].map(item => (
+      {['一对一教学', '维修维护', '疑问解答'].map(item => (
         <span key={item} className='opc-status rounded-md px-2.5 py-1'>{item}</span>
       ))}
     </div>
@@ -63,13 +63,13 @@ const OpcFooter = () => (
 )
 
 const SERVICE_DETAILS = {
-  游戏: '玩法原型 · 实验中',
-  小说: '世界观与连载 · 持续记录',
-  短剧: '脚本与分镜 · 原型中',
-  工具产品: '独立产品 · 打磨中',
-  流量媒体: '获客渠道 · 自动搭建',
-  AI企业工作流: '组织协作 · 自动运行',
-  量化交易: '策略观察 · 长期研究'
+  平凡吉他（初级篇）: '0基础民谣吉他入门教学第一册',
+  平凡吉他（中级篇）: '0基础民谣吉他入门教学第二册',
+  平凡吉他（高级篇）: '0基础民谣吉他入门教学第三册',
+  精通指板: '科学训练记忆吉他指板音，以音阶为主',
+  CAGED系统: '用5个和弦为主架构，学习指板音，以和弦为主',
+  指板上的乐理: '学习理解如何把乐理用在吉他上',
+  Brian Maillard主音吉他: '正在撰写教材第一册深度解读......'
 }
 
 const ServiceCard = ({ name }) => (
